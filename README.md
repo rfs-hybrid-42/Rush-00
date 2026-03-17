@@ -89,6 +89,9 @@ B   B
 CBBBA
 ```
 
+### ⭐ Bonus Features Implemented
+* **All Five Variations:** While the official subject requires teams to submit only their specifically assigned rush version, this repository includes fully functional and Norm-compliant source files for all five possible variations (**[`rush00.c`](ex00/rush00.c)**, **[`rush01.c`](ex00/rush01.c)**, **[`rush02.c`](ex00/rush02.c)**, **[`rush03.c`](ex00/rush03.c)** and **[`rush04.c`](ex00/rush04.c)**).
+
 ---
 
 ## 🛠️ Instructions
